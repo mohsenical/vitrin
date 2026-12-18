@@ -10,14 +10,13 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 
 
-import { IoIosArrowRoundBack } from "react-icons/io";
 import { IoIosArrowBack } from "react-icons/io";
 import ProposalProducts from "@/components/modules/ProposalProducts";
 
 
 function Offer() {
     return (
-        <div className="bg-red-500 py-3 sm:py-1 w-full sm:rounded-md overflow-hidden rounded-sm">
+        <div className="bg-red-500 py-3 sm:py-1 w-full sm:rounded-md overflow-hidden rounded-sm mt-8 sm:mt-0">
             <div className="flex flex-col md:flex-row justify-center h-full mx-1">
 
                 <div className="flex md:flex-col items-center justify-between md:justify-center md:space-y-3 w-full md:w-[15%] px-2 py-1 pb-3">
