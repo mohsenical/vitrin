@@ -9,14 +9,14 @@ import ProposalProducts from './ProposalProducts';
 
 function Proposal({ sectiontitle }) {
     return (
-        <div className='w-full bg-gray-50 p-3 border border-gray-300 rounded-md shadow shadow-black/10 my-2'>
+        <div className='w-full bg-gray-50 px-3 py-2 sm:py-1 border border-gray-300 rounded-md shadow shadow-black/10 overflow-hidden'>
             {/* Headers */}
             <div className='w-full justify-start items-center mb-3 sm:mb-5 mr-2 mt-1 sm:mt-2'>
                 <span className='text-[15px] font-bold'>{sectiontitle}</span>
             </div>
 
             {/* Mobile Size */}
-            <div className="inline-block sm:hidden h-[90%] sm:h-full w-full rounded-xl">
+            <div className="inline-block sm:hidden h-full sm:h-full w-full rounded-xl">
                 <Swiper
                     slidesPerView={2}
                     spaceBetween={3}
@@ -28,43 +28,43 @@ function Proposal({ sectiontitle }) {
                     className="h-full rounded-md "
                 >
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-1.webp" price="1,200,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-2.webp" price="1,200,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-3.webp" price="1,200,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-4.webp" price="12,300,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-5.webp" price="121,000,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-6.webp" price="178,200,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-7.webp" price="10,200,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-8.webp" price="7,200,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-9.webp" price="760,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-10.webp" price="3,700,000" />
                     </SwiperSlide>
 
@@ -93,43 +93,43 @@ function Proposal({ sectiontitle }) {
                     className="h-full rounded-md"
                 >
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-1.webp" price="1,200,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-2.webp" price="1,200,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-3.webp" price="1,200,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-4.webp" price="12,300,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-5.webp" price="121,000,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-6.webp" price="178,200,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-7.webp" price="10,200,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-8.webp" price="7,200,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-9.webp" price="760,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-10.webp" price="3,700,000" />
                     </SwiperSlide>
                 </Swiper>
@@ -148,43 +148,43 @@ function Proposal({ sectiontitle }) {
                     className="h-full rounded-md"
                 >
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-1.webp" price="1,200,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-2.webp" price="1,200,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-3.webp" price="1,200,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-4.webp" price="12,300,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-5.webp" price="121,000,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-6.webp" price="178,200,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-7.webp" price="10,200,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-8.webp" price="7,200,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-9.webp" price="760,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-10.webp" price="3,700,000" />
                     </SwiperSlide>
                 </Swiper>
@@ -203,43 +203,43 @@ function Proposal({ sectiontitle }) {
                     className="h-full rounded-md"
                 >
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-1.webp" price="1,200,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-2.webp" price="1,200,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-3.webp" price="1,200,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-4.webp" price="12,300,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-5.webp" price="121,000,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-6.webp" price="178,200,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-7.webp" price="10,200,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-8.webp" price="7,200,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-9.webp" price="760,000" />
                     </SwiperSlide>
 
-                    <SwiperSlide className="h-[90%] overflow-hidden ">
+                    <SwiperSlide className="h-full overflow-hidden ">
                         <ProposalProducts image="product-10.webp" price="3,700,000" />
                     </SwiperSlide>
                 </Swiper>

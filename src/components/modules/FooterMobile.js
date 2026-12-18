@@ -11,7 +11,7 @@ import { FaUser } from "react-icons/fa";
 
 function FooterMobile() {
     return (
-        <div className='fixed bottom-2 right-[45px] z-10 sm:hidden flex justify-evenly w-[80%] p-0.5 sm:bg-none border-t border-t-gray-300 *:flex *:flex-col *:justify-center *:items-center *:cursor-pointer rounded-full backdrop-blur-2xl shadow-black/50 shadow-sm '>
+        <div className='fixed bottom-7 right-[45px] z-10 sm:hidden flex justify-evenly w-[80%] p-0.5 sm:bg-none border-t border-t-gray-300 *:flex *:flex-col *:justify-center *:items-center *:cursor-pointer rounded-full backdrop-blur-2xl shadow-black/50 shadow-sm '>
 
 
             <MenuMobile href="/">

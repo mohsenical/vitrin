@@ -137,7 +137,7 @@ function Footer() {
             </div >
 
             {/* Start Mobile Size */}
-            < div className='z-10 sm:hidden flex flex-col gap-y-0.5 w-full p-2 *:py-1 border-t border-t-gray-300 shadow-xl pb-15 sm:pb-0' >
+            < div className='z-10 sm:hidden flex flex-col gap-y-0.5 w-full p-2 *:py-1 border-t border-t-gray-300 shadow-xl pb-20 sm:pb-0' >
                 <div className='flex justify-center items-center w-full'>
                     <button className='py-2 px-2.5 text-[15px] rounded-full text-gray-600 bg-white border border-gray-300 hover:text-black hover:border-gray-500 transition-all cursor-pointer'>رفتن به بالا</button>
                 </div>

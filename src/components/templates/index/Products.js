@@ -5,14 +5,14 @@ import React from 'react'
 function Products() {
     return (
         <>
-            <div className='w-full sm:rounded-md relative'>
+            <div className='sm:w-full sm:rounded-md relative'>
                 <div className=' w-full px-1'>
 
                     {/* SectionTitle */}
                     <SectionTitle sectiontitle="پیشنهادات ما" />
 
                     {/* Product */}
-                    <div className='grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-1 w-full *:flex *:justify-center *:items-center py-2'>
+                    <div className='grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-5 gap-1 w-full *:flex *:justify-center *:items-center py-2'>
                         <Card image="product-1.webp" alt="product-1" />
                         <Card image="product-2.webp" alt="product-2" />
                         <Card image="product-3.webp" alt="product-3" />
