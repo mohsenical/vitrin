@@ -26,15 +26,17 @@ function index() {
                             <span className='text-[15px] sm:text-[20px] text-gray-800 font-bold'>با ما تماس بگیرید</span>
                         </div>
 
-                        <span className='text-[11px] sm:text-[12px] md:text-[13px] text-gray-500'>از طریق فرم زیر با ما تماس بگیرید و تیم فنی ویترین  در اسرع وقت به راهنمایی شما پاسخ میدهد</span>
+                        <div className='px-1 sm:px-0'>
+                            <span className='text-[11px] sm:text-[12px] md:text-[13px] text-gray-500 leading-5 sm:leading-0'>از طریق فرم زیر با ما تماس بگیرید و تیم فنی ویترین  در اسرع وقت به راهنمایی شما پاسخ میدهد</span>
+                        </div>
                     </div>
 
 
                     <div className='h-[85%] py-0 sm:py-0 px-2 sm:px-4 mt-5 border bg-white border-gray-300 rounded-none sm:rounded-md overflow-hidden'>
 
                         {/* Headers */}
-                        <div className='flex justify-center sm:justify-center items-center h-[10%] py-4 sm:py-5 sm:p-3 border-b border-gray-300'>
-                            <span className='text-[15px] sm:text-[16px] text-gray-800'> کاربر محترم, برای پاسخ گویی بهتر لطفا تمایی فیلد های زیر را پر کنید</span>
+                        <div className='flex justify-center sm:justify-center items-center h-[10%] py-4 sm:py-5 sm:p-3 px-1 border-b border-gray-300'>
+                            <span className='text-[14px] sm:text-[16px] text-gray-800 leading-5 sm:leading-0'> کاربر محترم, برای پاسخ گویی بهتر لطفا تمایی فیلد های زیر را پر کنید</span>
                         </div>
 
                         {/* Body */}
