@@ -43,9 +43,9 @@ function Categoreis() {
                 </div>
             </div>
 
-            <button className='flex md:hidden justify-center items-center bg-white border border-gray-300 text-center py-1.5 px-2 rounded-md absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 cursor-pointer'>
-                {/* <span className='text-[15px] text-gray-500 truncate' onClick={showAllCategoryHandeler}>مشاهده بیشتر</span> */}
-            </button>
+            {/* <button className='flex md:hidden justify-center items-center bg-white border border-gray-300 text-center py-1.5 px-2 rounded-md absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 cursor-pointer'>
+                <span className='text-[15px] text-gray-500 truncate' onClick={showAllCategoryHandeler}>مشاهده بیشتر</span>
+            </button> */}
         </div>
     )
 }

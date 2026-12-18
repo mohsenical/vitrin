@@ -26,12 +26,9 @@ export default function Home() {
 
       {/* Body Section */}
       <div className="flex flex-col justify-center items-center gap-y-1 w-full sm:*:w-[95%] md:*:w-[90%] XL:*:w-[80%] *:my-2 bg-white">
-        {/* <Stories /> */}
         <Categoreis />
         <Advertisements />
-        <Proposal sectiontitle="تخفیف های ویژه" />
         <Products />
-
         <Proposal sectiontitle="محصولات پیشنهادی" />
         <Proposal sectiontitle="کالاهای مشابه" />
       </div >

@@ -14,9 +14,6 @@ function BasketItems() {
             {/* Basket Products */}
             <div className='flex flex-col divide-y divide-gray-300 *:py-3 px-2'>
                 <BasketProducts />
-                <BasketProducts />
-                <BasketProducts />
-                <BasketProducts />
             </div>
         </div>
     )
