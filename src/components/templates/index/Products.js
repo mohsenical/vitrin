@@ -6,18 +6,14 @@ import React from 'react'
 function Products() {
     return (
         <>
-            <div className='sm:w-full sm:rounded-md relative mb-4'>
+            <div className='sm:w-full'>
                 <div className=' w-full px-1'>
 
                     {/* SectionTitle */}
-                    <SectionTitle sectiontitle="پیشنهادات ما" />
+                    <SectionTitle sectiontitle="پیشنهادات ما" button="انتخواب محصول" />
 
                     {/* Product */}
                     <div>
-                        <div className='w-full h-5 bg-red-500'>
-
-                        </div>
-
                         <div className='grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-5 gap-1 w-full *:flex *:justify-center *:items-center py-2'>
                             <Card image="product-1.webp" alt="product-1" />
                             <Card image="product-2.webp" alt="product-2" />

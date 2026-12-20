@@ -65,8 +65,8 @@ function index() {
                     <MiniCard />
                 </div>
 
-                <div className='w-[full] mx-auto'>
-                    {/* <Offer /> */}
+                <div className='flex flex-col gap-y-2 w-[full] mx-auto my-2'>
+                    <Offer />
                     <Proposal sectiontitle="کالاهای مشابه" />
                 </div>
             </div >

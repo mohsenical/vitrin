@@ -89,8 +89,8 @@ function Sellers() {
             </div>
 
             {/* Sellers to Descktop */}
-            <div className="hidden sm:inline-block w-full my-1">
-                <div className="*:odd:bg-gray-100 *:even:bg-white  *:py-2 *:w-full">
+            <div className="hidden md:inline-block w-full my-1">
+                <div className="*:odd:bg-gray-100 *:even:bg-white *:grid md:*:grid-cols-4 *:grid-cols-4 *:py-2 *:w-full">
                     <Seller />
                     <Seller />
                     <Seller />
