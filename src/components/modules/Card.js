@@ -10,8 +10,8 @@ function Card({ image, alt }) {
             <div className="flex flex-col min-h-50 justify-center gap-y-0 p-2 shadow-sm shadow-black/30 hover:shadow-md hover:shadow-black/50 transition-all">
                 {/* <span className="text-[12px] text-red-600">فروش ویژه</span> */}
 
-                <div className='flex justify-center items-center m-auto w-[180px] h-[220px] sm:h-[200px] md:h-[250px]'>
-                    <img src={`/Images/Products/${image}`} alt={alt} className="w-full h-full object-contain object-center" />
+                <div className='flex justify-center items-center py-2'>
+                    <img src={`/Images/Products/${image}`} alt={alt} className="h-[180px] sm:h-[200px]  object-contain object-center" />
                 </div>
 
                 <div className="flex flex-col gap-y-2 justify-center items-center px-1">

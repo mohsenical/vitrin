@@ -16,10 +16,10 @@ import ProposalProducts from "@/components/modules/ProposalProducts";
 
 function Offer() {
     return (
-        <div className="bg-red-500 py-3 sm:py-1 w-full sm:rounded-md overflow-hidden rounded-sm mt-8 sm:mt-0">
+        <div className="bg-red-500 py-2 sm:py-1 w-full sm:rounded-md overflow-hidden rounded-sm mt-8 sm:mt-0">
             <div className="flex flex-col md:flex-row justify-center h-full mx-1">
 
-                <div className="flex md:flex-col items-center justify-between md:justify-center md:space-y-3 w-full md:w-[15%] px-2 py-1 pb-3">
+                <div className="flex md:flex-col items-center justify-between md:justify-center md:space-y-3 w-full md:w-[15%] px-2 py-1 pb-1">
 
                     <div className="flex flex-row md:flex-col justify-center gap-y-1 items-center space-x-1.5 md:space-y-1">
                         <img src="/Images/Offer/AmazingOffer.svg" className="mb-1 w-[25px] sm:w-[40px] md:w-[120px] h-[22px] sm:h-[20px] md:w-[120px] " alt="AmazingOffer" />
@@ -37,8 +37,8 @@ function Offer() {
                 {/* Mobile Size */}
                 <div className="inline-block sm:hidden sm:h-full w-full md:w-[85%] rounded-xl">
                     <Swiper
-                        slidesPerView={2}
-                        spaceBetween={3}
+                        slidesPerView={2.4}
+                        spaceBetween={1}
                         freeMode={false}
                         pagination={{
                             clickable: true,
@@ -98,10 +98,10 @@ function Offer() {
                     </Swiper>
                 </div>
 
-                {/* Ipad Size */}
+                {/* sm Size */}
                 <div className="hidden sm:inline-block md:hidden h-full sm:h-full w-full md:w-[85%] rounded-xl">
                     <Swiper
-                        slidesPerView={3}
+                        slidesPerView={3.5}
                         spaceBetween={4}
                         freeMode={false}
                         pagination={{
@@ -165,7 +165,7 @@ function Offer() {
                 {/* xl Size */}
                 <div className="hidden md:inline-block xl:hidden h-full sm:h-full w-full md:w-[85%] rounded-xl">
                     <Swiper
-                        slidesPerView={4}
+                        slidesPerView={4.5}
                         spaceBetween={4}
                         freeMode={false}
                         pagination={{

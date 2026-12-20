@@ -18,8 +18,8 @@ function Proposal({ sectiontitle }) {
             {/* Mobile Size */}
             <div className="inline-block sm:hidden h-full sm:h-full w-full rounded-xl">
                 <Swiper
-                    slidesPerView={2}
-                    spaceBetween={3}
+                    slidesPerView={2.4}
+                    spaceBetween={1}
                     freeMode={false}
                     pagination={{
                         clickable: true,
@@ -80,10 +80,10 @@ function Proposal({ sectiontitle }) {
                 </Swiper>
             </div>
 
-            {/* Ipad Size */}
+            {/* sm Size */}
             <div className="hidden sm:inline-block md:hidden h-full sm:h-full w-full rounded-xl">
                 <Swiper
-                    slidesPerView={3}
+                    slidesPerView={3.5}
                     spaceBetween={4}
                     freeMode={false}
                     pagination={{
@@ -135,10 +135,10 @@ function Proposal({ sectiontitle }) {
                 </Swiper>
             </div>
 
-            {/* deskTop Size */}
+            {/* xl Size */}
             <div className="hidden md:inline-block h-full xl:hidden w-full rounded-xl">
                 <Swiper
-                    slidesPerView={4}
+                    slidesPerView={4.5}
                     spaceBetween={6}
                     freeMode={false}
                     pagination={{

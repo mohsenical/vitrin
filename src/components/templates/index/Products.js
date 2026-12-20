@@ -6,7 +6,7 @@ import React from 'react'
 function Products() {
     return (
         <>
-            <div className='sm:w-full sm:rounded-md relative'>
+            <div className='sm:w-full sm:rounded-md relative mb-4'>
                 <div className=' w-full px-1'>
 
                     {/* SectionTitle */}

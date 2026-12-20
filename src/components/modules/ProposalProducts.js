@@ -5,9 +5,11 @@ function ProposalProducts() {
     return (
         <div className='p-[1px] rounded-md overflow-hidde p-1'>
             <Link href="/products/next" className='flex flex-col gap-y-1 h-full w-full bg-white border-gray-300 border border-gray-300 rounded-md cursor-pointer overflow-hidden'>
-                <div className='w-[80%] sm:h-[90%] h-[180px] sm:h-full mx-auto'>
-                    <img src='/Images/SingleProduct/iphone-1.webp' alt='' className='w-full h-full object-fill' />
+
+                <div className='flex justify-center items-cente py-2'>
+                    <img src='/Images/SingleProduct/iphone-1.webp' alt='' className='h-[150px] sm:h-[180px] object-center object-contain' />
                 </div>
+
                 <div className='flex flex-col gap-y-0.5 sm:gap-y-2'>
                     <div className='w-full flex justify-start items-center px-2'>
                         <span className='text-[12px] sm:text-[14px] font-bold leading-5 sm:leading-5 line-clamp-3 sm:line-clamp-none text-gray-700'>کاور مدل سیلیکونی مناسب برای گوشی موبایل اپل iPhone 13/iPhone 14</span>
