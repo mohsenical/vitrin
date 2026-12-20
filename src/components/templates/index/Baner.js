@@ -24,7 +24,7 @@ function Baner() {
                 }}
 
                 modules={[Autoplay]}
-                className="w-full h-50 sm:h-60 md:h-120 my-0 sm:m-1"
+                className="w-full h-60 sm:h-60 md:h-120 my-0 sm:m-1"
             >
                 <SwiperSlide className='px-0.5 rounded-md overflow-hidden' >
                     <Link href="/">
