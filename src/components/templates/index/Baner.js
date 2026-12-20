@@ -23,7 +23,7 @@ function Baner() {
                     dynamicBullets: true,
                 }}
 
-                modules={[Autoplay]}
+                modules={[Autoplay, Pagination]}
                 className="w-[98%] sm:w-full h-40 sm:h-55 md:h-90 xl:h-120 my-0 sm:m-1 rounded-xl "
             >
                 <SwiperSlide className='px-0.5 rounded-md overflow-hidden' >

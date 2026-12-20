@@ -40,7 +40,7 @@ function OtpCode({ phone, backRegister }) {
 
 
             <div className='w-full flex justify-center items-center'>
-                <button className='w-full p-2 text-[20px] rounded-md text-white bg-gradient-to-t from-red-600 to-red-500 cursor-pointer'>
+                <button className='w-full p-2 text-[14px] rounded-md text-white bg-gradient-to-t from-red-600 to-red-500 cursor-pointer'>
                     تایید
                 </button>
             </div>

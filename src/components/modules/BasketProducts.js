@@ -39,7 +39,7 @@ function BasketProducts() {
                             <div className='flex justify-center items-center gap-x-1 *:text-gray-600'>
                                 <span className='text-[10px] md:text-[12px]'>شیک سنتر</span>
                                 <div className='w-[4px] md:w-[5px] h-[4px] md:h-[5px] bg-gray-400 mx-0.5 md:mx-1 rounded-full'></div>
-                                <span className='text-[10px] md:text-[12px]'>سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا</span>
+                                <span className='text-[10px] md:text-[12px]'>سرویس ویژه ویترین: 7 روز تضمین بازگشت کالا</span>
                             </div>
                         </div>
 

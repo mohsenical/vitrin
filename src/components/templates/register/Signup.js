@@ -36,13 +36,13 @@ function Signup({ registerHandeler }) {
             </div>
 
             <div className='w-full flex justify-center items-center '>
-                <button onClick={registerHandeler} className='w-[90%] p-2 text-[20px] rounded-md text-white bg-gradient-to-t from-red-600 to-red-500 cursor-pointer'>
+                <button onClick={registerHandeler} className='w-[90%] p-2 text-[14px] rounded-md text-white bg-gradient-to-t from-red-600 to-red-500 cursor-pointer'>
                     ورود به ویترین
                 </button>
             </div>
 
             <div className='flex justify-around text-[20px] text-gray-600'>
-                <span className='text-[12px]'> ورود شما به معنای پذیرش  <Link href="/" className='text-red-500'>شرایط دیجی‌کالا</Link> و  <Link href="/" className='text-red-500'>قوانین حریم ‌خصوصی</Link> است</span>
+                <span className='text-[12px]'> ورود شما به معنای پذیرش  <Link href="/" className='text-red-500'>شرایط ویترین</Link> و  <Link href="/" className='text-red-500'>قوانین حریم ‌خصوصی</Link> است</span>
             </div>
 
         </div>

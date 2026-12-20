@@ -12,7 +12,7 @@ function ProposalProducts() {
 
                 <div className='flex flex-col gap-y-0.5 sm:gap-y-2'>
                     <div className='w-full flex justify-start items-center px-2'>
-                        <span className='text-[12px] sm:text-[14px] font-bold leading-5 sm:leading-5 line-clamp-3 sm:line-clamp-none text-gray-700'>کاور مدل سیلیکونی مناسب برای گوشی موبایل اپل iPhone 13/iPhone 14</span>
+                        <span className='text-[12px] sm:text-[14px] font-bold leading-5 sm:leading-5 line-clamp-2 sm:line-clamp-none text-gray-700'>کاور مدل سیلیکونی مناسب برای گوشی موبایل اپل iPhone 13/iPhone 14</span>
                     </div>
 
                     <div className='flex flex-col justify-end items-end gap-y-1 p-1 sm:p-2 ml-1'>

@@ -10,6 +10,7 @@ import Footer from "@/components/modules/Footer";
 import FooterMobile from "@/components/modules/FooterMobile";
 import TopBar from "@/components/modules/TopBar";
 import TopbarMobile from "@/components/templates/index/TopbarMobile";
+import Brands from "@/components/templates/index/Brands";
 
 export const metadata = {
   default: "ویترین",
@@ -21,11 +22,12 @@ export default function Home() {
     <div className="">
       <TopBar />
       <TopbarMobile />
-
       <Baner />
+
 
       {/* Body Section */}
       <div className="flex flex-col justify-center items-center gap-y-1 *:w-[99%] sm:*:w-[95%] md:*:w-[90%] XL:*:w-[80%] *:my-2 bg-white">
+        <Brands />
         <Offer />
         <Categoreis />
         <Advertisements />

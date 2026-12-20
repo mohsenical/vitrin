@@ -53,8 +53,8 @@ function Seller() {
                     </div>
 
                     <div className='flex items-start flex-col gap-y-2 '>
-                        <span className="text-[12px] text-gray-800">تحویل عادی دیجی‌کالا</span>
-                        <span className="text-[12px] text-gray-700">تحویل سریع دیجی‌کالا (تهران و کرج)</span>
+                        <span className="text-[12px] text-gray-800">تحویل عادی ویترین</span>
+                        <span className="text-[12px] text-gray-700">تحویل سریع ویترین (تهران و کرج)</span>
                     </div>
                 </div>
             </div>

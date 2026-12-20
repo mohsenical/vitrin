@@ -15,7 +15,7 @@ function Card({ image, alt }) {
                 </div>
 
                 <div className="flex flex-col gap-y-2 justify-center items-center px-1">
-                    <span className="text-[14px] text-gray-700 leading-5 ">کیت پنچرگیری لاستیک خودرو سیموند مدل YP-015 مجموعه 15 عددی</span>
+                    <span className="text-[14px] text-gray-700 leading-5 line-clamp-2 sm:line-clamp-none">کیت پنچرگیری لاستیک خودرو سیموند مدل YP-015 مجموعه 15 عددی</span>
 
                     <div className="flex justify-between items-center w-full">
                         <div>
