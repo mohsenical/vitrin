@@ -218,6 +218,8 @@ body {
   font-family: IRANSansXFaNum;
 }
 
+/* hide Scroll */
+
 .hide-scrollbar {
   -ms-overflow-style: none;
   scrollbar-width: none;
@@ -225,4 +227,53 @@ body {
 
 .hide-scrollbar::-webkit-scrollbar {
   display: none;
+}
+
+
+
+
+/* Pagination Container */
+.hero-slider {
+  position: relative;
+  padding-bottom: 0 !important;
+}
+
+/* Pagination Container */
+.hero-slider .swiper-pagination {
+  position: absolute;
+  bottom: 18px !important;
+  width: 100% !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  z-index: 20;
+}
+
+/* Inactive Bullets */
+.hero-slider .swiper-pagination-bullet {
+  display: block !important;
+  width: 7px !important;
+  height: 7px !important;
+
+  margin: 0 !important;
+  background: #ffffff !important;
+  opacity: 0.65 !important;
+
+  border-radius: 50% !important;
+  transform: none !important;
+
+  transition: background-color 0.25s ease !important;
+}
+
+/* Active Bullet */
+.hero-slider .swiper-pagination-bullet-active {
+  width: 22px !important;
+  height: 7px !important;
+
+  background: #171717 !important;
+  opacity: 1 !important;
+
+  border-radius: 20px !important;
 }

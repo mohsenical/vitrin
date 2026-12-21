@@ -20,51 +20,54 @@ function page() {
         <>
             <TopBar />
             <TopbarMobile />
-            <div className='flex justify-between bg-red-500 '>
-                <div className='flex flex-col items-center max-w-[20%] *:flex *:flex-col *:items-center *:justify-center *:gap-y-1 *:py-2 *:px-0.5 *:text-center *:w-full *:cursor-pointer'>
+
+            <div className='flex justify-between h-screen'>
+                <div className='overflow-y-auto hide-scrollbar items-center  w-[24%] *:flex *:flex-col *:items-center *:justify-center *:gap-y-2 *:py-4 *:px-0.5 *:text-center *:w-full *:cursor-pointer'>
                     <div className=''>
-                        <CiMobile3 className='text-gray-500 text-[20px]' />
-                        <span className='w-full text-[7px] text-gray-500 leading-3'>موبایل</span>
+                        <CiMobile3 className='text-gray-500 text-[30px]' />
+                        <span className='leading-5 w-full text-[12px] text-gray-500 leading-3'>موبایل</span>
                     </div>
 
                     <div className='border-l border-gray-300 bg-gray-100'>
-                        <LiaLaptopCodeSolid className='text-gray-500 text-[20px]' />
-                        <span className='w-full text-[7px] text-gray-500 leading-3'>لپتاپ ها</span>
+                        <LiaLaptopCodeSolid className='text-gray-500 text-[30px]' />
+                        <span className='leading-5 w-full text-[12px] text-gray-500 leading-3'>لپتاپ ها</span>
                     </div>
 
                     <div className='border-l border-gray-300 bg-gray-100'>
-                        <AiOutlineProduct className='text-gray-500 text-[20px]' />
-                        <span className='w-full text-[7px] text-gray-500 leading-3'>کالاهای دیجیتال</span>
+                        <AiOutlineProduct className='text-gray-500 text-[30px]' />
+                        <span className='leading-5 w-full text-[12px] text-gray-500 leading-3'>کالاهای دیجیتال</span>
                     </div>
 
                     <div className='border-l border-gray-300 bg-gray-100'>
-                        <CgSmartHomeRefrigerator className='text-gray-500 text-[20px]' />
-                        <span className='w-full text-[7px] text-gray-500 leading-3'>لواظم خانگی و برقی</span>
+                        <CgSmartHomeRefrigerator className='text-gray-500 text-[30px]' />
+                        <span className='leading-5 w-full text-[12px] text-gray-500 leading-3'>لواظم خانگی و برقی</span>
                     </div>
 
                     <div className='border-l border-gray-300 bg-gray-100'>
-                        <IoColorPaletteSharp className='text-gray-500 text-[20px]' />
-                        <span className='w-full text-[7px] text-gray-500 leading-3'>لواظم تحریر</span>
+                        <IoColorPaletteSharp className='text-gray-500 text-[30px]' />
+                        <span className='leading-5 w-full text-[12px] text-gray-500 leading-3'>لواظم تحریر</span>
                     </div>
 
                     <div className='border-l border-gray-300 bg-gray-100'>
-                        <GiPirateCoat className='text-gray-500 text-[20px]' />
-                        <span className='w-full text-[7px] text-gray-500 leading-3'>لباس</span>
+                        <GiPirateCoat className='text-gray-500 text-[30px]' />
+                        <span className='leading-5 w-full text-[12px] text-gray-500 leading-3'>لباس</span>
                     </div>
 
                     <div className='border-l border-gray-300 bg-gray-100'>
-                        <GiPirateCoat className='text-gray-500 text-[20px]' />
-                        <span className='w-full text-[7px] text-gray-500 leading-3'>لباس</span>
+                        <GiPirateCoat className='text-gray-500 text-[30px]' />
+                        <span className='leading-5 w-full text-[12px] text-gray-500 leading-3'>لباس</span>
                     </div>
 
                     <div className='border-l border-gray-300 bg-gray-100'>
-                        <GiPirateCoat className='text-gray-500 text-[20px]' />
-                        <span className='w-full text-[7px] text-gray-500 leading-3'>لباس</span>
+                        <GiPirateCoat className='text-gray-500 text-[30px]' />
+                        <span className='leading-5 w-full text-[12px] text-gray-500 leading-3'>لباس</span>
+                    </div>
+
+                    <div className='border-l border-gray-300 bg-gray-100 h-[5rem]'>
                     </div>
                 </div>
 
-
-                <div className='flex flex-col justify-start items-center w-[85%] p-2'>hi</div>
+                <div>hi</div>
             </div>
             <FooterMobile />
         </>

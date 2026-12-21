@@ -8,7 +8,7 @@ import { BiSupport } from "react-icons/bi";
 
 function TopbarMobile() {
     return (
-        <div className='md:hidden flex items-center w-full bg-gray-100 py-1'>
+        <div className=' md:hidden flex items-center w-full bg-gray-100 py-1 shadow-md shadow-black/10 z-9999 mb-1'>
             <div className='flex justify-between items-center w-full p-3'>
                 <div className='flex justify-center items-center p-2 bg-white border border-gray-300 rounded-full *:text-gray-800 cursor-pointer hover:border-gray-500 transition-all'>
                     <BiSupport className='text-[20px]' />
