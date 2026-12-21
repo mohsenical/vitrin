@@ -10,7 +10,7 @@ function FiltersProduct() {
                 <button className='text-[15px] text-white p-2 rounded-xl bg-gradient-to-t from-blue-800 to-blue-400 cursor-pointer'>حذف فیلترها</button>
             </div>
 
-            <div className='w-full h-90 px-2 *:flex *:flex-1 *:justify-between *:items-center *:px-3 *:py-4 *:cursor-pointer divide-y-1 divide-gray-300 overflow-y-auto'>
+            <div className='hide-scrollbar w-full h-90 px-2 *:flex *:flex-1 *:justify-between *:items-center *:px-3 *:py-4 *:cursor-pointer divide-y-1 divide-gray-300 overflow-y-auto'>
                 <Filter sectiontitle="قابلیت‌های مقاومتی" />
                 <Filter sectiontitle="نگهداری" />
                 <Filter sectiontitle="رنگ صفحه" />
