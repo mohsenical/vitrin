@@ -5,9 +5,8 @@ import MenuMobile from "@/components/modules/MenuMobile"
 import { AiFillHome } from "react-icons/ai";
 import { BiCategoryAlt } from "react-icons/bi";
 import { RiShoppingCartLine } from "react-icons/ri";
-import { GoHeartFill } from "react-icons/go";
 import { FaUser } from "react-icons/fa";
-
+import { IoIosContacts } from "react-icons/io";
 
 function FooterMobile() {
     return (
@@ -19,9 +18,13 @@ function FooterMobile() {
                 {/* <span className='text-[12px]'>خانه</span> */}
             </MenuMobile>
 
+            <MenuMobile href="/category">
+                <BiCategoryAlt className='text-[22px] mb-0.5' />
+                {/* <span className='text-[12px]'>دسته بندی</span> */}
+            </MenuMobile>
 
             <MenuMobile href="/contact-us">
-                <BiCategoryAlt className='text-[22px] mb-0.5' />
+                <IoIosContacts className='text-[22px] mb-0.5' />
                 {/* <span className='text-[12px]'>دسته بندی</span> */}
             </MenuMobile>
 
