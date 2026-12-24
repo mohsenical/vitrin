@@ -3,7 +3,7 @@ import React from 'react'
 
 function FiltersProduct() {
     return (
-        <div className='hidden xl:inline-block w-[30%] sticky self-start top-20 border border-gray-300 rounded-md overflow-hidden'>
+        <div className='hidden xl:inline-block w-[30%] sticky self-start top-28 border border-gray-300 rounded-md overflow-hidden'>
             <div className='flex justify-between items-center w-full p-4 border-b border-gray-300 shadow-md shadow-black/10'>
                 <span className='text-[20px] font-bold text-gray-800'>فیلترها</span>
 

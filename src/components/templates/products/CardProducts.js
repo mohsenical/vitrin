@@ -2,7 +2,7 @@ import React from 'react'
 
 import Card from '@/components/modules/Card'
 
-function FilterProducts() {
+function CardProducts() {
     return (
         <div className='grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl: gap-1 w-full bg-white *:flex *:justify-center *:items-center'>
             <Card image="product-1.webp" alt="product-1" />
@@ -30,4 +30,4 @@ function FilterProducts() {
     )
 }
 
-export default FilterProducts
+export default CardProducts

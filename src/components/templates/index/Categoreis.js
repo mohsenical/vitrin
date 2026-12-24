@@ -21,7 +21,7 @@ function Categoreis() {
 
             {/* Categoreis */}
             <div className={`w-full ${showAllCategory ? "" : ""} md:h-full mt-1 overflow-hidden transition-all m-1`}>
-                <div className='grid grid-cols-4 sm:grid-cols-5 md:grid-cols-9 gap-y-1 h-[80%] w-full *:flex *:justify-center *:items-center'>
+                <div className='grid grid-cols-3 sm:grid-cols-5 md:grid-cols-7 xl:grid-cols-9 gap-y-1 h-[80%] w-full *:flex *:justify-center *:items-center'>
                     <Category image="category-1.webp" alt="category-1" sectiontitle="موبایل" />
                     <Category image="category-2.webp" alt="category-1" sectiontitle="لپ تاپ" />
                     <Category image="category-3.webp" alt="category-1" sectiontitle="کالا دیجیتال" />
