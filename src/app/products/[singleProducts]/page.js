@@ -36,7 +36,7 @@ function index() {
                     </div>
 
                     {/* Details Products & Add to basket */}
-                    <div className='flex flex-col justify-between items-center md:w-[65%] w-full h-full bg-red-200 md:bg-white '>
+                    <div className='flex flex-col justify-between items-center md:w-[65%] w-full h-full bg-red-200 md:bg-white'>
                         <HeaderProductDetail />
 
                         <div className='flex justify-between gap-x-2 w-full relative'>

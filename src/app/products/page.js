@@ -26,7 +26,7 @@ function index() {
                     <div className='flex flex-col px-0 sm:px-1 mb-2'>
                         <FilteredProductsmobile />
 
-                        <div className='flex'>
+                        <div className='flex gap-x-1'>
                             {/* selected filter */}
                             <FiltersProduct />
 
