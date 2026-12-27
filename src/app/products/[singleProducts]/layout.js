@@ -11,21 +11,23 @@ import HeaderProductDetail from '@/components/templates/singleProduct/HeaderProd
 import ContentDetailsProduct from '@/components/templates/singleProduct/ContentDetailsProduct';
 import SingleProductsContarct from '@/components/modules/SingleProductsContarct';
 import Sellers from '@/components/templates/singleProduct/Sellers';
-import MenuProductDetails from '@/components/templates/singleProduct/MenuProductDetails';
-import DetailsProduct from '@/components/templates/singleProduct/DetailsProduct';
 import MiniCard from '@/components/templates/singleProduct/MiniCard';
 import Proposal from '@/components/modules/Proposal';
 import Offer from '@/components/templates/index/Offer';
+import TopbarMobile from '@/components/templates/index/TopbarMobile';
+import Link from 'next/link';
 
 export const metadata = {
     title: "محصول 14568",
 }
 
 
-function index() {
+function layout({ children }) {
     return (
         <div>
             <TopBar />
+            <TopbarMobile />
+
             <div className='w-full sm:px-2 sm:my-2'>
                 <HeaderSingleProduct />
 
@@ -57,12 +59,28 @@ function index() {
 
                 <div className='w-full border-2 border-gray-200 my-0 md:my-2'></div>
 
+                {/* Sellers Table */}
                 <Sellers />
 
-                <MenuProductDetails />
+
+                {/* Show Detail Products */}
+                <div className='flex justify-start items-center w-full border-b border-gray-300 px-2 *:py-1 *:px-4 mt-1 transition-all *:transition-all *:cursor-pointer'>
+                    <Link href="/products/react/reviewOfExpertise" className='border-b-4 border-red-500 *:text-red-500 rounded-sm  *:transition-all'>
+                        <span className='text-[14px] font-bold text-gray-600'>بررسی تخصصی</span>
+                    </Link>
+
+                    <Link href="/products/react/specifications" className='hover:border-b-4 hover:border-red-500 hover:*:text-red-500 hover:rounded-sm *:transition-all'>
+                        <span className='text-[14px] font-bold text-gray-600'>مشخصات</span>
+                    </Link>
+
+                    <Link href="/products/react/comments" className='hover:border-b-4 hover:border-red-500 hover:*:text-red-500 hover:rounded-sm *:transition-all'>
+                        <span className='text-[14px] font-bold text-gray-600'>دیدگاه ها</span>
+                    </Link>
+
+                </div>
 
                 <div className='flex w-full gap-x-2 px-2'>
-                    <DetailsProduct />
+                    {children}
 
                     <MiniCard />
                 </div>
@@ -79,6 +97,6 @@ function index() {
     )
 }
 
-export default index
+export default layout
 
 

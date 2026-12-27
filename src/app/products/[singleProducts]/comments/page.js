@@ -6,7 +6,7 @@ import { BsStars } from "react-icons/bs";
 import { IoIosArrowBack } from "react-icons/io";
 import Comment from '@/components/modules/Comment';
 
-function Comments() {
+function page() {
     return (
         <div className='w-full py-2'>
             <SectionHeaders sectiontitle="دیدگاه ها" />
@@ -14,7 +14,7 @@ function Comments() {
             <div className='flex flex-col md:flex-row justify-between gap-x-1'>
 
                 {/* Side bar */}
-                <div className='inline-block md:sticky md:self-start md:top-20 md:w-[25%] p-2 *:py-2 border border-gray-300 bg-gray-50 rounded-md'>
+                <div className='inline-block md:sticky md:self-start md:top-30 md:w-[25%] p-2 *:py-2 border border-gray-300 bg-gray-50 rounded-md'>
                     <div className='flex justify-start items-center gap-x-0.5'>
                         <span className='text-[20px] text-gray-800'>4.5</span>
                         <span className='text-[15px] text-gray-600'>از 5</span>
@@ -87,4 +87,4 @@ function Comments() {
     )
 }
 
-export default Comments
+export default page

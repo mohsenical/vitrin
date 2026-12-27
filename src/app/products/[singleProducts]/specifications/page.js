@@ -3,7 +3,7 @@ import React from 'react'
 import SectionHeaders from '@/components/modules/SectionHeaders'
 
 
-function Specifications() {
+function page() {
     return (
         <div className='w-full py-2'>
             <SectionHeaders sectiontitle="مشخصات" />
@@ -48,4 +48,4 @@ function Specifications() {
     )
 }
 
-export default Specifications
+export default page

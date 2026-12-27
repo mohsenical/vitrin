@@ -7,7 +7,7 @@ import SectionHeaders from '@/components/modules/SectionHeaders'
 import { IoIosArrowBack } from "react-icons/io";
 
 
-function ReviewOfExpertise() {
+function page() {
 
     const [showText, setShowText] = useState(true)
 
@@ -36,5 +36,5 @@ function ReviewOfExpertise() {
     )
 }
 
-export default ReviewOfExpertise
+export default page
 
