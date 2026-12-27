@@ -15,7 +15,7 @@ import MiniCard from '@/components/templates/singleProduct/MiniCard';
 import Proposal from '@/components/modules/Proposal';
 import Offer from '@/components/templates/index/Offer';
 import TopbarMobile from '@/components/templates/index/TopbarMobile';
-import Link from 'next/link';
+import MenuProductDetails from '@/components/templates/singleProduct/MenuProductDetails';
 
 export const metadata = {
     title: "محصول 14568",
@@ -64,20 +64,7 @@ function layout({ children }) {
 
 
                 {/* Show Detail Products */}
-                <div className='flex justify-start items-center w-full border-b border-gray-300 px-2 *:py-1 *:px-4 mt-1 transition-all *:transition-all *:cursor-pointer'>
-                    <Link href="/products/react/reviewOfExpertise" className='border-b-4 border-red-500 *:text-red-500 rounded-sm  *:transition-all'>
-                        <span className='text-[14px] font-bold text-gray-600'>بررسی تخصصی</span>
-                    </Link>
-
-                    <Link href="/products/react/specifications" className='hover:border-b-4 hover:border-red-500 hover:*:text-red-500 hover:rounded-sm *:transition-all'>
-                        <span className='text-[14px] font-bold text-gray-600'>مشخصات</span>
-                    </Link>
-
-                    <Link href="/products/react/comments" className='hover:border-b-4 hover:border-red-500 hover:*:text-red-500 hover:rounded-sm *:transition-all'>
-                        <span className='text-[14px] font-bold text-gray-600'>دیدگاه ها</span>
-                    </Link>
-
-                </div>
+                <MenuProductDetails />
 
                 <div className='flex w-full gap-x-2 px-2'>
                     {children}

@@ -11,10 +11,10 @@ function page() {
         <div className='w-full py-2'>
             <SectionHeaders sectiontitle="دیدگاه ها" />
 
-            <div className='flex flex-col md:flex-row justify-between gap-x-1'>
+            <div className='flex flex-col xl:flex-row justify-between gap-x-1'>
 
                 {/* Side bar */}
-                <div className='inline-block md:sticky md:self-start md:top-30 md:w-[25%] p-2 *:py-2 border border-gray-300 bg-gray-50 rounded-md'>
+                <div className='inline-block xl:sticky xl:self-start xl:top-30 xl:w-[25%] p-2 *:py-2 mb-0 sm:m-2 xl:mb-0 border border-gray-300 bg-gray-50 rounded-md'>
                     <div className='flex justify-start items-center gap-x-0.5'>
                         <span className='text-[20px] text-gray-800'>4.5</span>
                         <span className='text-[15px] text-gray-600'>از 5</span>
