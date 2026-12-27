@@ -31,7 +31,9 @@ function index() {
 
                 {/* Body */}
                 <div className='flex flex-col md:flex-row justify-between px-0 sm:px-1 gap-x-3 w-full'>
-                    <ImagesProduct />
+                    <div className='w-full md:w-[35%] pt-2 bg-white'>
+                        <ImagesProduct />
+                    </div>
 
                     {/* Details Products & Add to basket */}
                     <div className='flex flex-col justify-between items-center md:w-[65%] w-full h-full bg-red-200 md:bg-white '>

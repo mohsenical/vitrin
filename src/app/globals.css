@@ -219,7 +219,6 @@ body {
 }
 
 /* hide Scroll */
-
 .hide-scrollbar {
   -ms-overflow-style: none;
   scrollbar-width: none;
