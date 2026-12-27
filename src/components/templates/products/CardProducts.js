@@ -4,7 +4,7 @@ import Card from '@/components/modules/Card'
 
 function CardProducts() {
     return (
-        <div className='grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl: gap-1 w-full bg-white *:flex *:justify-center *:items-center'>
+        <div className='grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-1 w-full bg-white *:flex *:justify-center *:items-center'>
             <Card image="product-1.webp" alt="product-1" />
             <Card image="product-2.webp" alt="product-2" />
             <Card image="product-3.webp" alt="product-3" />

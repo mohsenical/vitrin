@@ -16,21 +16,21 @@ function FilteredProductsmobile() {
 
     return (
         <div className=''>
-            <div className='xl:hidden w-full border border-gray-300 rounded-md overflow-hidden mb-1 shadow-md shadow-black/10'>
-                <div onClick={openFilters} className='flex justify-between items-center w-full p-3 border-b border-gray-300 shadow-md shadow-black/10 cursor-pointer'>
+            <div className='xl:hidden w-full border border-gray-300 rounded-md overflow-hidden shadow-md shadow-black/10'>
+                <div onClick={openFilters} className='flex justify-between items-center w-full p-2 px-3 border-b border-gray-300 shadow-md shadow-black/10 cursor-pointer'>
                     <span className='text-[20px] font-bold text-gray-800'>فیلترها</span>
 
-                    <button className='text-[15px] text-white p-2 rounded-xl bg-gradient-to-t from-blue-800 to-blue-400 cursor-pointer *:transition-all '>
+                    <button className='text-[15px] text-white p-1.5 rounded-xl bg-gradient-to-t from-blue-800 to-blue-400 cursor-pointer *:transition-all '>
                         {
                             isOpen ? (
-                                <div className='flex justify-center items-center gap-x-2 p-0.5'>
-                                    <span className=''>انتخواب فیلترها</span>
-                                    <IoIosArrowDown />
+                                <div className='flex justify-center items-center gap-x-2 p-0.5 *:transition-all'>
+                                    {/* <span className=''>حذف فیلترها</span> */}
+                                    <IoIosArrowDown className='rotate-180' />
                                 </div>
                             ) : (
-                                <div className='flex justify-center items-center gap-x-2 p-0.5'>
-                                    <span>حذف فیلترها</span>
-                                    <IoIosArrowDown className='rotate-180' />
+                                <div className='flex justify-center items-center gap-x-2 p-0.5 *:transition-all'>
+                                    {/* <span>انتخواب فیلترها</span> */}
+                                    <IoIosArrowDown />
                                 </div>
                             )
                         }
@@ -38,7 +38,7 @@ function FilteredProductsmobile() {
                 </div>
 
 
-                <div className={`${isOpen ? "grid-rows-[1fr] opacity-100 h-90" : "grid-rows-[0fr] opacity-0 h-0"}  transition-all overflow-hidden transition-[grid-template-rows,opacity] duration-300 ease-in-out hide-scrollbar w-full  px-2 *:flex *:flex-1 *:justify-between *:items-center *:px-3 *:py-4 *:cursor-pointer divide-y-1 divide-gray-300 overflow-y-auto`}>
+                <div className={`${isOpen ? "grid-rows-[1fr] opacity-100 h-60" : "grid-rows-[0fr] opacity-0 h-0"}  transition-all overflow-hidden transition-[grid-template-rows,opacity] duration-300 ease-in-out hide-scrollbar w-full  px-2 *:flex *:flex-1 *:justify-between *:items-center *:px-3 *:py-4 *:cursor-pointer divide-y-1 divide-gray-300 overflow-y-auto`}>
                     <Filter sectiontitle="قابلیت‌های مقاومتی" />
                     <Filter sectiontitle="نگهداری" />
                     <Filter sectiontitle="رنگ صفحه" />

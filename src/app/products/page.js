@@ -16,15 +16,14 @@ function index() {
 
 
             <div className='flex flex-col justify-center items-center py-1 sm:p-2'>
-                <div className='flex flex-col gap-1 w-full sm:w-[98%] md:w-[93%] px-1 sm:px-1 md:px-5 py-2 sm:py-0'>
+                <div className='flex flex-col gap-x-1 w-full sm:w-[98%] md:w-[93%] px-1 sm:px-1 md:px-5 py-2 sm:py-0'>
 
                     {/* TopBar */}
                     <TopbarProducts />
 
 
                     {/* Body */}
-                    <div className='flex flex-col gap-y-3 gap-1 px-0 sm:px-1 mb-2'>
-
+                    <div className='flex flex-col px-0 sm:px-1 mb-2'>
                         <FilteredProductsmobile />
 
                         <div className='flex'>
