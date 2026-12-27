@@ -12,10 +12,6 @@ function TopbarProducts() {
                 </div>
 
                 <span>
-                    پربازدید ترین
-                </span>
-
-                <span>
                     جدید ترین
                 </span>
 
