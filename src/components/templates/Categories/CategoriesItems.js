@@ -4,7 +4,7 @@ import { IoIosArrowBack } from "react-icons/io";
 
 function CategoriesItems() {
     return (
-        <div className='px-3 py-4 w-full overflow-y-auto hide-scrollbar '>
+        <div className='px-3 py-4 w-full overflow-y-auto hide-scrollbar h-150'>
             <div className='flex justify-start items-center gap-x-2 w-full p-2 mb-5 *:text-blue-950 *:text-[13px]'>
                 <span>همه محصولات موبایل</span>
 

@@ -18,7 +18,7 @@ function page() {
             <TopBar />
             <TopbarMobile />
 
-            <div className='flex justify-between *:h-150'>
+            <div className='flex justify-between'>
                 <SideBarCategory />
                 <CategoriesItems />
             </div>
