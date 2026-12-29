@@ -3,10 +3,10 @@ import React from 'react'
 import CategoryProductDetails from '@/components/modules/MenuProductDetails';
 
 
-function ShowProductDetails() {
+function MenuProductDetails() {
     return (
-        <div className='flex justify-start items-center w-full border-b border-gray-300 px-2 *:py-1 *:px-4 mt-1 transition-all *:transition-all *:cursor-pointer'>
-            <CategoryProductDetails href="/products/react/">
+        <div className='flex justify-center sm:justify-start xl:justify-center items-center w-fullsm:py-2 py-1 sm:px-3 px-2 mt-1 transition-all *:transition-all *:cursor-pointer'>
+            <CategoryProductDetails href="/products/react">
                 <span className='text-[14px] font-bold '>بررسی تخصصی</span>
             </CategoryProductDetails>
 
@@ -21,4 +21,4 @@ function ShowProductDetails() {
     )
 }
 
-export default ShowProductDetails
+export default MenuProductDetails
