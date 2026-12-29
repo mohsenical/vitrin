@@ -68,7 +68,7 @@ function page() {
                     </div>
                 </div>
 
-                <div className='p-3 w-full'>
+                <div className='px-3 py-4 w-full'>
                     <div className='flex justify-start items-center gap-x-2 w-full p-2 *:text-blue-950 *:text-[14px]'>
                         <span>همه محصولات موبایل</span>
 
