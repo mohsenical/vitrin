@@ -14,7 +14,7 @@ export const metadata = {
 
 function page() {
     return (
-        <>
+        <div className='h-dvh overflow-hidden'>
             <TopBar />
             <TopbarMobile />
 
@@ -24,7 +24,7 @@ function page() {
             </div>
 
             <FooterMobile />
-        </>
+        </div>
     )
 }
 
