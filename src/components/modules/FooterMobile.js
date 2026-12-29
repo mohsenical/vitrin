@@ -24,8 +24,7 @@ function FooterMobile() {
             </MenuMobile>
 
             <MenuMobile href="/contact-us">
-                <IoIosContacts className='text-[22px] mb-0.5' />
-                {/* <span className='text-[12px]'>دسته بندی</span> */}
+                <IoIosContacts className='text-[22px] mb-0.5' size={25} />
             </MenuMobile>
 
             <MenuMobile href="/basket">
