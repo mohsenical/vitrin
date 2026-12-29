@@ -1,12 +1,15 @@
 
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
+import { createPortal } from "react-dom";
 import Image from "next/image";
+
 import {
     FiChevronLeft,
     FiChevronRight,
     FiMaximize2,
+    FiX,
 } from "react-icons/fi";
 
 const images = [
@@ -18,24 +21,45 @@ const images = [
     "/Images/SingleProduct/iphone-2.webp",
     "/Images/SingleProduct/iphone-3.webp",
     "/Images/SingleProduct/iphone-4.webp",
+];
 
-]
-
-export default function ProductGallery({ }) {
+export default function ProductGallery() {
     const [activeIndex, setActiveIndex] = useState(0);
     const [isZoomOpen, setIsZoomOpen] = useState(false);
+    const [mounted, setMounted] = useState(false);
 
-    if (!images.length) return null;
+    useEffect(() => {
+        setMounted(true);
+    }, []);
 
     const nextImage = () => {
         setActiveIndex((prev) => (prev + 1) % images.length);
     };
 
     const prevImage = () => {
-        setActiveIndex(
-            (prev) => (prev - 1 + images.length) % images.length
-        );
+        setActiveIndex((prev) => (prev - 1 + images.length) % images.length);
     };
+
+    // Close with Escape
+    useEffect(() => {
+        if (!isZoomOpen) return;
+
+        const handleKeyDown = (e) => {
+            if (e.key === "Escape") setIsZoomOpen(false);
+            if (e.key === "ArrowRight") prevImage();
+            if (e.key === "ArrowLeft") nextImage();
+        };
+
+        document.addEventListener("keydown", handleKeyDown);
+        document.body.style.overflow = "hidden";
+
+        return () => {
+            document.removeEventListener("keydown", handleKeyDown);
+            document.body.style.overflow = "";
+        };
+    }, [isZoomOpen]);
+
+    if (!images.length) return null;
 
     return (
         <div className="w-full space-y-4" dir="rtl">
@@ -49,7 +73,7 @@ export default function ProductGallery({ }) {
                     fill
                     priority
                     sizes="(max-width: 768px) 100vw, 50vw"
-                    className="cursor-zoom-in object-contain p-4 sm:p-8 transition-transform duration-500 group-hover:scale-105"
+                    className="cursor-zoom-in object-contain p-4 transition-transform duration-500 group-hover:scale-105 sm:p-8"
                     onClick={() => setIsZoomOpen(true)}
                 />
 
@@ -86,14 +110,14 @@ export default function ProductGallery({ }) {
                     </>
                 )}
 
-                {/* Image Counter */}
+                {/* Counter */}
                 <div className="absolute bottom-4 left-4 rounded-full bg-black/60 px-3 py-1 text-xs text-white backdrop-blur-sm">
                     {activeIndex + 1} / {images.length}
                 </div>
             </div>
 
             {/* Thumbnails */}
-            <div className="flex gap-3 overflow-x-auto pb-2 ">
+            <div className="flex gap-3 overflow-x-auto pb-2">
                 {images.map((image, index) => (
                     <button
                         key={`${image}-${index}`}
@@ -117,22 +141,54 @@ export default function ProductGallery({ }) {
                 ))}
             </div>
 
-            {/* Fullscreen Image */}
-            {isZoomOpen && (
+            {/* Fullscreen Modal */}
+            {mounted && isZoomOpen && createPortal(
                 <div
-                    className="fixed inset-0 z-[100] flex items-center justify-center bg-black/95 p-4 z-995"
+                    className="fixed inset-0 z-[9999999] flex items-center justify-center bg-black/95 p-4"
                     onClick={() => setIsZoomOpen(false)}
                 >
+                    {/* Close Button */}
                     <button
                         type="button"
                         onClick={() => setIsZoomOpen(false)}
                         aria-label="بستن تصویر"
-                        className="absolute right-5 top-5 z-20 text-3xl text-white"
+                        className="absolute right-5 top-5 z-20 grid h-11 w-11 place-items-center rounded-full bg-white/10 text-white transition hover:bg-white/20"
                     >
-                        ×
+                        <FiX size={25} />
                     </button>
 
-                    <div className="relative h-[85vh] w-full max-w-5xl">
+                    {/* Previous */}
+                    {images.length > 1 && (
+                        <>
+                            <button
+                                type="button"
+                                onClick={(e) => {
+                                    e.stopPropagation();
+                                    prevImage();
+                                }}
+                                className="absolute right-4 z-20 grid h-11 w-11 place-items-center rounded-full bg-white/10 text-white hover:bg-white/20 sm:right-8"
+                            >
+                                <FiChevronRight size={28} />
+                            </button>
+
+                            <button
+                                type="button"
+                                onClick={(e) => {
+                                    e.stopPropagation();
+                                    nextImage();
+                                }}
+                                className="absolute left-4 z-20 grid h-11 w-11 place-items-center rounded-full bg-white/10 text-white hover:bg-white/20 sm:left-8"
+                            >
+                                <FiChevronLeft size={28} />
+                            </button>
+                        </>
+                    )}
+
+                    {/* Image */}
+                    <div
+                        className="relative h-[85vh] w-full max-w-5xl"
+                        onClick={(e) => e.stopPropagation()}
+                    >
                         <Image
                             src={images[activeIndex]}
                             alt="تصویر بزرگ محصول"
@@ -141,7 +197,13 @@ export default function ProductGallery({ }) {
                             className="object-contain"
                         />
                     </div>
-                </div>
+
+                    {/* Counter */}
+                    <div className="absolute bottom-5 rounded-full bg-white/10 px-4 py-2 text-sm text-white">
+                        {activeIndex + 1} / {images.length}
+                    </div>
+                </div>,
+                document.body
             )}
         </div>
     );
