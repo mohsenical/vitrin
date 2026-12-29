@@ -13,19 +13,16 @@ function CategoriesItems() {
 
 
             <div className='divide-y divide-gray-300 w-full *:px-3 *:py-5'>
-                <CategoryItemsAccordion />
-                <CategoryItemsAccordion />
-                <CategoryItemsAccordion />
-                <CategoryItemsAccordion />
-                <CategoryItemsAccordion />
-                <CategoryItemsAccordion />
-                <CategoryItemsAccordion />
-                <CategoryItemsAccordion />
-                <CategoryItemsAccordion />
-                <CategoryItemsAccordion />
-                <CategoryItemsAccordion />
-                <CategoryItemsAccordion />
-                <CategoryItemsAccordion />
+                <CategoryItemsAccordion title="گوشی های اپل" />
+                <CategoryItemsAccordion title="برند های مختلف گوشی" />
+                <CategoryItemsAccordion title="برند های برتر" />
+                <CategoryItemsAccordion title="گوشی بر اساس قیمت" />
+                <CategoryItemsAccordion title="گوشی بر اساس عملکرد" />
+                <CategoryItemsAccordion title="گوشی بر اساس حافظه داخلی" />
+                <CategoryItemsAccordion title="رزولیشن عکس" />
+                <CategoryItemsAccordion title="لواظم جانبی موبایل" />
+                <CategoryItemsAccordion title="قاب گوشی" />
+                <CategoryItemsAccordion title="داغ ترین ها" />
             </div>
         </div>
     )
