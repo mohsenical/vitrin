@@ -23,6 +23,11 @@ function CategoriesItems() {
                 <CategoryItemsAccordion title="لواظم جانبی موبایل" />
                 <CategoryItemsAccordion title="قاب گوشی" />
                 <CategoryItemsAccordion title="داغ ترین ها" />
+                <CategoryItemsAccordion title="گوشی بر اساس حافظه داخلی" />
+                <CategoryItemsAccordion title="رزولیشن عکس" />
+                <CategoryItemsAccordion title="لواظم جانبی موبایل" />
+                <CategoryItemsAccordion title="قاب گوشی" />
+                <CategoryItemsAccordion title="داغ ترین ها" />
             </div>
         </div>
     )
