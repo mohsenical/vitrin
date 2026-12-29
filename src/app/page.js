@@ -26,7 +26,7 @@ export default function Home() {
 
 
       {/* Body Section */}
-      <div className="flex flex-col justify-center items-center gap-y-1 *:w-[99%] sm:*:w-[95%] md:*:w-[90%] XL:*:w-[80%] *:my-2 bg-white">
+      <div className="mt-2 z-1 flex flex-col justify-center items-center gap-y-1 *:w-[99%] sm:*:w-[95%] md:*:w-[90%] XL:*:w-[80%] *:my-2 bg-white">
         <Brands />
         <Offer />
         <Categoreis />

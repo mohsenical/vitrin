@@ -13,7 +13,7 @@ import Link from 'next/link';
 
 function Baner() {
     return (
-        <>
+        <div className='sticky top-20 -z-1'>
             <Swiper
                 loop={true}
                 autoplay={{
@@ -24,7 +24,7 @@ function Baner() {
                 }}
 
                 modules={[Autoplay, Pagination]}
-                className="sticky top-0 hero-slider w-[98%] sm:w-full h-40 sm:h-55 md:h-90 xl:h-120 my-0 sm:m-1 rounded-xl"
+                className="hero-slider w-[98%] sm:w-full h-40 sm:h-55 md:h-90 xl:h-120 my-0 sm:m-1 rounded-xl"
             >
                 <SwiperSlide className='px-0.5 rounded-md overflow-hidden' >
                     <Link href="/">
@@ -50,7 +50,7 @@ function Baner() {
                     </Link>
                 </SwiperSlide >
             </Swiper >
-        </>
+        </div>
     )
 }
 
