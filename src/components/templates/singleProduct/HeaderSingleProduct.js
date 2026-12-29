@@ -5,7 +5,7 @@ import { AiOutlineShop } from "react-icons/ai";
 
 function HeaderSingleProduct() {
     return (
-        <div className='flex justify-between items-center w-full p-1'>
+        <div className='sticky top-0 z-10 rounded-md bg-white shadow-md shadow-black/10 md:shadow-none md:bg-none flex justify-between items-center w-full p-1'>
             <BreadCrump />
 
             {/* Sellers Button */}

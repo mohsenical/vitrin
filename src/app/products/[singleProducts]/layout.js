@@ -14,7 +14,7 @@ import Sellers from '@/components/templates/singleProduct/Sellers';
 import MiniCard from '@/components/templates/singleProduct/MiniCard';
 import Proposal from '@/components/modules/Proposal';
 import Offer from '@/components/templates/index/Offer';
-import TopbarMobile from '@/components/templates/index/TopbarMobile';
+// import TopbarMobile from '@/components/templates/index/TopbarMobile';
 import MenuProductDetails from '@/components/templates/singleProduct/MenuProductDetails';
 
 export const metadata = {
@@ -26,19 +26,19 @@ function layout({ children }) {
     return (
         <div>
             <TopBar />
-            <TopbarMobile />
+            {/* <TopbarMobile /> */}
 
             <div className='w-full sm:px-2 sm:my-2'>
                 <HeaderSingleProduct />
 
                 {/* Body */}
-                <div className='flex flex-col md:flex-row justify-between px-0 sm:px-1 gap-x-3 w-full'>
-                    <div className='w-full md:w-[35%] pt-2 bg-white'>
+                <div className='flex flex-col lg:flex-row justify-between px-0 md:px-1 gap-x-3 w-full'>
+                    <div className='z-1 sticky top-0 flex justify-center items-center w-full lg:w-[30%] xl:w-[35%] pt-2 bg-white'>
                         <ImagesProduct />
                     </div>
 
                     {/* Details Products & Add to basket */}
-                    <div className='flex flex-col justify-between items-center md:w-[65%] w-full h-full bg-red-200 md:bg-white'>
+                    <div className='z-1 flex flex-col justify-between items-center md:w-full lg:w-[70%] w-full h-full md:bg-white overflow-hidden'>
                         <HeaderProductDetail />
 
                         <div className='flex justify-between gap-x-2 w-full relative'>
@@ -57,17 +57,17 @@ function layout({ children }) {
                     <SingleProductsContarct image="support.svg" sectiontitle="امکان پرداخت درب محل" />
                 </div>
 
-                <div className='w-full border-2 border-gray-200 my-0 md:my-2'></div>
+                <div className='w-full border-2 border-gray-200 my-0 md:my-2 z-1'></div>
 
                 {/* Sellers Table */}
                 <Sellers />
 
-                <div className='w-full border-2 border-gray-200 my-0 md:my-2'></div>
+                <div className='w-full border-2 border-gray-200 my-0 md:my-2 z-1'></div>
 
                 {/* Show Detail Products */}
                 <MenuProductDetails />
 
-                <div className='flex w-full gap-x-2 px-2'>
+                <div className='flex w-full gap-x-2 px-2 z-1'>
 
                     {
                         children || (
@@ -80,7 +80,7 @@ function layout({ children }) {
                     <MiniCard />
                 </div>
 
-                <div className='flex flex-col gap-y-2 w-[full] mx-auto my-2'>
+                <div className='flex flex-col gap-y-2 w-[full] mx-auto my-2 z-1'>
                     <Offer />
                     <Proposal sectiontitle="کالاهای مشابه" />
                 </div>
