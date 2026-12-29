@@ -33,7 +33,7 @@ function layout({ children }) {
 
                 {/* Body */}
                 <div className='flex flex-col lg:flex-row justify-between px-0 md:px-1 gap-x-3 w-full'>
-                    <div className='z-1 sticky top-0 flex justify-center items-center w-full lg:w-[30%] xl:w-[35%] pt-2 bg-white'>
+                    <div className='z-1 sticky top-10 flex justify-center items-center w-full lg:w-[30%] xl:w-[35%] pt-2 bg-white'>
                         <ImagesProduct />
                     </div>
 
