@@ -10,6 +10,7 @@ import { AiOutlineProduct } from "react-icons/ai";
 import { CgSmartHomeRefrigerator } from "react-icons/cg";
 import { IoColorPaletteSharp } from "react-icons/io5";
 import { GiPirateCoat } from "react-icons/gi";
+import { IoIosArrowBack } from "react-icons/io";
 
 export const metadata = {
     title: "دسته بندی",
@@ -22,52 +23,60 @@ function page() {
             <TopbarMobile />
 
             <div className='flex justify-between h-screen'>
-                <div className='overflow-y-auto hide-scrollbar items-center  w-[24%] *:flex *:flex-col *:items-center *:justify-center *:gap-y-2 *:py-4 *:px-0.5 *:text-center *:w-full *:cursor-pointer'>
-                    <div className=''>
-                        <CiMobile3 className='text-gray-500 text-[30px]' />
-                        <span className='leading-5 w-full text-[12px] text-gray-500 leading-3'>موبایل</span>
+                <div className='overflow-y-auto hide-scrollbar items-center w-[22%] divide-y divide-gray-300 *:flex *:flex-col *:items-center *:justify-center *:gap-y-1 *:py-3 *:px-0.5 *:text-center *:w-full *:cursor-pointer'>
+                    <div className='*:text-red-500 '>
+                        <CiMobile3 className='text-[25px]' />
+                        <span className='leading-5 w-full text-[10px]'>موبایل</span>
                     </div>
 
-                    <div className='border-l border-gray-300 bg-gray-100'>
-                        <LiaLaptopCodeSolid className='text-gray-500 text-[30px]' />
-                        <span className='leading-5 w-full text-[12px] text-gray-500 leading-3'>لپتاپ ها</span>
+                    <div className='*:text-gray-500 border-l border-gray-300 bg-gray-100'>
+                        <LiaLaptopCodeSolid className='text-[25px]' />
+                        <span className='leading-5 w-full text-[10px]'>لپتاپ ها</span>
                     </div>
 
-                    <div className='border-l border-gray-300 bg-gray-100'>
-                        <AiOutlineProduct className='text-gray-500 text-[30px]' />
-                        <span className='leading-5 w-full text-[12px] text-gray-500 leading-3'>کالاهای دیجیتال</span>
+                    <div className='*:text-gray-500 border-l border-gray-300 bg-gray-100'>
+                        <AiOutlineProduct className='text-[25px]' />
+                        <span className='leading-5 w-full text-[10px]'>کالاهای دیجیتال</span>
                     </div>
 
-                    <div className='border-l border-gray-300 bg-gray-100'>
-                        <CgSmartHomeRefrigerator className='text-gray-500 text-[30px]' />
-                        <span className='leading-5 w-full text-[12px] text-gray-500 leading-3'>لواظم خانگی و برقی</span>
+                    <div className='*:text-gray-500 border-l border-gray-300 bg-gray-100'>
+                        <CgSmartHomeRefrigerator className='text-[25px]' />
+                        <span className='leading-5 w-full text-[10px]'>لواظم خانگی و برقی</span>
                     </div>
 
-                    <div className='border-l border-gray-300 bg-gray-100'>
-                        <IoColorPaletteSharp className='text-gray-500 text-[30px]' />
-                        <span className='leading-5 w-full text-[12px] text-gray-500 leading-3'>لواظم تحریر</span>
+                    <div className='*:text-gray-500 border-l border-gray-300 bg-gray-100'>
+                        <IoColorPaletteSharp className='text-[25px]' />
+                        <span className='leading-5 w-full text-[10px]'>لواظم تحریر</span>
                     </div>
 
-                    <div className='border-l border-gray-300 bg-gray-100'>
-                        <GiPirateCoat className='text-gray-500 text-[30px]' />
-                        <span className='leading-5 w-full text-[12px] text-gray-500 leading-3'>لباس</span>
+                    <div className='*:text-gray-500 border-l border-gray-300 bg-gray-100'>
+                        <GiPirateCoat className='text-[25px]' />
+                        <span className='leading-5 w-full text-[10px]'>لباس</span>
                     </div>
 
-                    <div className='border-l border-gray-300 bg-gray-100'>
-                        <GiPirateCoat className='text-gray-500 text-[30px]' />
-                        <span className='leading-5 w-full text-[12px] text-gray-500 leading-3'>لباس</span>
+                    <div className='*:text-gray-500 border-l border-gray-300 bg-gray-100'>
+                        <GiPirateCoat className='text-[25px]' />
+                        <span className='leading-5 w-full text-[10px]'>لباس</span>
                     </div>
 
-                    <div className='border-l border-gray-300 bg-gray-100'>
-                        <GiPirateCoat className='text-gray-500 text-[30px]' />
-                        <span className='leading-5 w-full text-[12px] text-gray-500 leading-3'>لباس</span>
+                    <div className='*:text-gray-500 border-l border-gray-300 bg-gray-100'>
+                        <GiPirateCoat className='text-[25px]' />
+                        <span className='leading-5 w-full text-[10px]'>لباس</span>
                     </div>
 
-                    <div className='border-l border-gray-300 bg-gray-100 h-[5rem]'>
+                    <div className='*:text-gray-500 border-l border-gray-300 bg-gray-100 h-[5rem]'>
                     </div>
                 </div>
 
-                <div>hi</div>
+                <div className='p-5 w-full'>
+                    <div className='flex justify-start items-center gap-x-2 w-full p-2 *:text-blue-950 *:text-[14px]'>
+                        <span>همه محصولات موبایل</span>
+
+                        <IoIosArrowBack />
+                    </div>
+
+                    <div></div>
+                </div>
             </div>
             <FooterMobile />
         </>

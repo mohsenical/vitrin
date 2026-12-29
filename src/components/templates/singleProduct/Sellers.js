@@ -14,53 +14,6 @@ import { IoMdClose } from "react-icons/io";
 
 function Sellers() {
 
-    const sellers = [
-        {
-            id: 1,
-            name: "ویترین",
-            price: 2599000,
-            oldPrice: 3544000,
-            discount: 43,
-            warranty: "گارانتی ۱۸ ماهه شرکتی",
-            rating: 96.6,
-            performance: "عالی",
-            delivery: "تحویل عادی ویترین",
-        },
-        {
-            id: 2,
-            name: "ویترین",
-            price: 2695400,
-            oldPrice: 3745000,
-            discount: 28,
-            warranty: "گارانتی ۱۸ ماهه ایستا",
-            rating: 78.4,
-            performance: "عالی",
-            delivery: "تحویل عادی ویترین",
-        },
-        {
-            id: 3,
-            name: "پارس بلو",
-            price: 2690000,
-            oldPrice: null,
-            discount: null,
-            warranty: "گارانتی ۱۸ ماهه آذین ارتباط ایرانیان",
-            rating: 87.8,
-            performance: "عالی",
-            delivery: "تحویل عادی ویترین",
-        },
-        {
-            id: 4,
-            name: "های تک کالا",
-            price: 2800000,
-            oldPrice: null,
-            discount: null,
-            warranty: "گارانتی ۱۸ ماهه ایستا",
-            rating: 85,
-            performance: "خیلی خوب",
-            delivery: "تحویل عادی ویترین",
-        },
-    ];
-
     const [showPanel, setShowPanel] = useState(false)
 
     const showAllSellers = () => {
