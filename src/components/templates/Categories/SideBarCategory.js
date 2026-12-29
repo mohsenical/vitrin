@@ -40,16 +40,6 @@ function SideBarCategory() {
                     <span className='leading-5 w-full text-[10px]'>لباس</span>
                 </div>
 
-                <div className='*:text-gray-500 border-l border-gray-300 bg-gray-100'>
-                    <GiPirateCoat className='text-[25px]' />
-                    <span className='leading-5 w-full text-[10px]'>لباس</span>
-                </div>
-
-                <div className='*:text-gray-500 border-l border-gray-300 bg-gray-100'>
-                    <GiPirateCoat className='text-[25px]' />
-                    <span className='leading-5 w-full text-[10px]'>لباس</span>
-                </div>
-
                 <div className='*:text-gray-500 border-l border-gray-300 bg-gray-100 h-[5rem]'></div>
             </div>
         </div>
