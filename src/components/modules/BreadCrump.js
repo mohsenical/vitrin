@@ -6,19 +6,19 @@ function BreadCrump() {
         <div className='flex justify-center sm:justify-start items-center w-full sm:w-[80%]'>
             <div className='flex justify-center items-center divide-x divide-gray-300 *:px-4 py-4'>
 
-                <Link href="/" className='text-[15px] text-gray-500 hover:text-gray-600 transition-all'>
+                <Link href="/" className='text-[15px] text-gray-800 hover:text-gray-600 transition-all'>
                     خانه
                 </Link>
 
 
 
-                <Link href="/" className='text-[15px] text-gray-500 hover:text-gray-600 transition-all'>
+                <Link href="/" className='text-[15px] text-gray-800 hover:text-gray-600 transition-all'>
                     محصولات
                 </Link>
 
 
 
-                <Link href="/" className='text-[15px] text-gray-500 hover:text-gray-600 transition-all'>
+                <Link href="/" className='text-[15px] text-gray-800 hover:text-gray-600 transition-all'>
                     صندلی بچه ها
                 </Link>
 
