@@ -33,12 +33,12 @@ function layout({ children }) {
 
                 {/* Body */}
                 <div className='flex flex-col lg:flex-row justify-between px-0 md:px-1 gap-x-3 w-full'>
-                    <div className='z-1 sticky top-10 flex justify-center items-center w-full lg:w-[30%] xl:w-[35%] pt-2 bg-white'>
+                    <div className='z-1 sticky top-10 sm:top-0 flex justify-center items-center w-full lg:w-[30%] xl:w-[35%] pt-2 bg-white'>
                         <ImagesProduct />
                     </div>
 
                     {/* Details Products & Add to basket */}
-                    <div className='z-1 flex flex-col justify-between items-center md:w-full lg:w-[70%] w-full h-full md:bg-white overflow-hidden'>
+                    <div className='z-1 top-10 sm:top-0 flex flex-col justify-between items-center md:w-full lg:w-[70%] w-full h-full md:bg-white overflow-hidden'>
                         <HeaderProductDetail />
 
                         <div className='flex justify-between gap-x-2 w-full relative'>
