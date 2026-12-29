@@ -8,7 +8,7 @@ import { GiPirateCoat } from "react-icons/gi";
 
 function SideBarCategory() {
     return (
-        <div className='overflow-y-auto hide-scrollbar items-center w-[35%] divide-y divide-gray-300 *:flex *:flex-col *:items-center *:justify-center *:gap-y-[6.5px] *:py-3 *:px-0.5 *:text-center *:w-full *:cursor-pointer'>
+        <div className='overflow-y-auto hide-scrollbar items-center w-[35%] divide-y divide-gray-300 *:flex *:flex-col *:items-center *:justify-center *:gap-y-2 *:py-3 *:px-0.5 *:text-center *:w-full *:cursor-pointer'>
             <div className='*:text-red-500 '>
                 <CiMobile3 className='text-[25px]' />
                 <span className='leading-5 w-full text-[10px]'>موبایل</span>
