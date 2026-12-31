@@ -6,7 +6,7 @@ import { IoIosArrowBack } from "react-icons/io";
 
 
 
-function OtpCode({ phone, backRegister }) {
+function OtpCode({ phone }) {
     return (
         <>
             <div className='fixed right-5 top-5 sm:hidden'>
