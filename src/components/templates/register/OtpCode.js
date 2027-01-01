@@ -53,11 +53,11 @@ function OtpCode({ phone }) {
                         </span>
                     </div>
 
-                    <div className='w-full flex justify-center items-center w-full'>
+                    <Link href="/dashboard" className='w-full flex justify-center items-center w-full'>
                         <button className='w-full p-3.5 text-[14px] rounded-md text-white bg-gradient-to-t from-red-600 to-red-500 cursor-pointer'>
                             ورود به ویترین
                         </button>
-                    </div>
+                    </Link>
                 </div>
 
             </div >
