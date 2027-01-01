@@ -22,7 +22,7 @@ export default function DashboardPage() {
       </div>
 
       <section>
-        <h2 className="text-[14px] font-bold text-gray-800">آمار کلی فروشگاه</h2>
+        <h2 className="text-[15px] font-bold text-gray-800">آمار کلی فروشگاه</h2>
 
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4 mt-4">
           {dashboardStats.map((item) => <StatCard key={item.title} item={item} />)}
