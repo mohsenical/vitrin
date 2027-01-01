@@ -22,7 +22,7 @@ function TopBarBasket() {
     return (
         <>
             {/* TopBar */}
-            <div className="hidden md:inline-block sticky top-0 self-start space-y-1 sm:space-y-0  w-full *:py-1 px-2 py-0 sm:py-1 sm:my-0 sm:px-3 bg-gray-100 sm:bg-white z-90 sm:shadow-sm sm:shadow-black/10">
+            <div className="hidden md:inline-block sticky top-0 self-start space-y-1 sm:space-y-0  w-full *:py-1 px-2 py-0 sm:py-1 sm:my-0 sm:px-3 bg-gray-100 sm:bg-white z-99999999 sm:shadow-sm sm:shadow-black/10">
                 {/* Logo & Search - Sign-Up & basKet */}
                 <div className="flex items-center w-full h-[60%]">
 
