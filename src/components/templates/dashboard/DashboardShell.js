@@ -29,7 +29,7 @@ export default function DashboardShell({ children }) {
                     showSidbar={showSidbar}
                 />
 
-                <main className="mx-auto w-full max-w-[1600px] p-5 sm:p-8">سلام</main>
+                <main className="mx-auto w-full max-w-[1600px] p-5 sm:p-8">{children}</main>
             </div>
 
         </>
