@@ -35,8 +35,10 @@ export default function DashboardPage() {
         </div>
 
         <div className="rounded-2xl border border-gray-100 bg-white p-5">
-          <h3 className="text-sm font-bold text-gray-900">دسترسی سریع</h3>
-          <p className="mt-1 text-xs text-gray-400">مدیریت بخش‌های مهم فروشگاه</p>
+          <div className="flex flex-col gap-y-1.5">
+            <h3 className="text-sm font-bold text-gray-900">دسترسی سریع</h3>
+            <p className="mt-1 text-xs text-gray-400">مدیریت بخش‌های مهم فروشگاه</p>
+          </div>
 
           <div className="mt-5 space-y-3">
             {[
@@ -44,15 +46,15 @@ export default function DashboardPage() {
               { title: "مدیریت سفارش‌ها", href: "/dashboard/orders" },
               { title: "ایجاد کد تخفیف", href: "/dashboard/discounts" },
               { title: "بررسی تیکت‌ها", href: "/dashboard/tickets" },
-            ].map((item) => <Link key={item.href} href={item.href} className="flex items-center justify-between rounded-xl border border-gray-100 p-3 text-xs font-medium text-gray-600 transition hover:border-red-100 hover:bg-red-50 hover:text-red-600">{item.title}<FiArrowLeft size={16} /></Link>)}
-          </div>
-
-          <div className="mt-5 rounded-xl bg-red-50 p-4">
-            <p className="text-xs font-bold text-red-700">ویترین، مدیریت آسان‌تر!</p>
-            <p className="mt-2 text-[11px] leading-6 text-red-500">تمام بخش‌های فروشگاه خود را از یک پنل مدیریت کنید.</p>
+            ].map((item) =>
+              <Link key={item.href} href={item.href} className="flex items-center justify-between rounded-xl border border-gray-100 p-3 text-gray-600 transition hover:border-red-100 hover:bg-red-50 hover:text-red-600">
+                <span className="text-[12px] font-bold">{item.title}</span>
+                <FiArrowLeft size={16} />
+              </Link>)}
           </div>
         </div>
       </section>
+
       <RecentOrders />
     </div>
   );
