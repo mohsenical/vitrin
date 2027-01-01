@@ -8,19 +8,23 @@ import { dashboardStats } from "../../data/dashboard";
 export default function DashboardPage() {
   return (
     <div className="space-y-7">
-      <section className="flex flex-col justify-between gap-5 sm:flex-row sm:items-center">
-        <div>
-          <h1 className="text-xl font-black text-gray-900 sm:text-2xl">سلام، به ویترین خوش آمدید!</h1>
-          <p className="mt-2 text-xs leading-6 text-gray-400">در این قسمت می‌توانید وضعیت فروشگاه و عملکرد آن را مدیریت کنید.</p>
+
+      <div className="flex flex-col gap-y-4 sm:flex-row sm:items-center sm:justify-between sm:w-full">
+        <div className="flex flex-col gap-y-1">
+          <h1 className="text-[18px] font-bold text-gray-900 sm:text-2xl">سلام، به ویترین خوش آمدید!</h1>
+          <p className="mt-2 text-[12px] leading-6 text-gray-400">در این قسمت می‌توانید وضعیت فروشگاه و عملکرد آن را مدیریت کنید.</p>
         </div>
+
         <div className="flex w-fit items-center gap-2 rounded-xl border border-gray-200 bg-white px-4 py-3 text-xs text-gray-500">
-          <FiCalendar size={16} />گزارش کلی فروشگاه
+          <FiCalendar size={16} />
+          <span>گزارش کلی فروشگاه</span>
         </div>
-      </section>
+      </div>
 
       <section>
-        <h2 className="mb-4 text-sm font-bold text-gray-800">آمار کلی فروشگاه</h2>
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
+        <h2 className="text-[14px] font-bold text-gray-800">آمار کلی فروشگاه</h2>
+
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4 mt-4">
           {dashboardStats.map((item) => <StatCard key={item.title} item={item} />)}
         </div>
       </section>
